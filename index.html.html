@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mushfiq Al Rafi | Aspiring Aeronautical Engineer & Student Leader</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts & FontAwesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Space Grotesk"', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            space: {
+              900: '#060913',
+              800: '#0d1326',
+              700: '#141e3d',
+              accent: '#38bdf8', // Cyan/Sky
+              glow: '#0284c7'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #060913;
+      color: #e2e8f0;
+      font-family: 'Inter', sans-serif;
+    }
+    .accent-gradient {
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .glass-card {
+      background: rgba(13, 19, 38, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.12);
+    }
+    .glass-card:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+      transform: translateY(-2px);
+      transition: all 0.3s ease;
+    }
+  </style>
+</head>
+<body class="selection:bg-sky-500 selection:text-white">
+
+  <!-- NAVIGATION -->
+  <nav class="fixed top-0 left-0 w-full z-50 glass-card border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-xl font-bold tracking-wider font-heading text-white flex items-center gap-2">
+        <i class="fa-solid fa-shuttle-space text-sky-400"></i>
+        <span>MUSHFIQ<span class="text-sky-400">.</span></span>
+      </a>
+      <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-sky-400 transition">About</a>
+        <a href="#leadership" class="hover:text-sky-400 transition">Leadership</a>
+        <a href="#achievements" class="hover:text-sky-400 transition">Achievements</a>
+        <a href="#events" class="hover:text-sky-400 transition">Conferences</a>
+        <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+      </div>
+      <a href="mailto:rafi.deepstormml@gmail.com" class="px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-lg bg-sky-500/10 border border-sky-400/30 text-sky-400 hover:bg-sky-500 hover:text-slate-900 transition duration-300">
+        Get in Touch
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="about" class="pt-36 pb-20 relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-8 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/20 text-xs font-medium text-sky-300">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Prospective Undergraduate in Aeronautical Engineering
+        </div>
+        <h1 class="text-4xl md:text-6xl font-bold font-heading text-white leading-tight">
+          Hi, I'm <span class="accent-gradient">Mushfiq Al Rafi</span>
+        </h1>
+        <p class="text-lg text-slate-300 max-w-2xl leading-relaxed">
+          Science scholar at <strong class="text-white">Notre Dame College, Dhaka</strong> with a perfect GPA record (5.00/5.00). 
+          Driven by aerospace innovation, competitive robotics, and large-scale youth leadership across nationwide summits and international simulations.
+        </p>
+
+        <!-- Quick Stats -->
+        <div class="grid grid-cols-3 gap-4 pt-4 max-w-lg">
+          <div class="glass-card p-4 rounded-xl text-center">
+            <div class="text-2xl font-bold font-heading text-sky-400">5.00</div>
+            <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">HSC & SSC GPA</div>
+          </div>
+          <div class="glass-card p-4 rounded-xl text-center">
+            <div class="text-2xl font-bold font-heading text-sky-400">10+</div>
+            <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Conferences & Summits</div>
+          </div>
+          <div class="glass-card p-4 rounded-xl text-center">
+            <div class="text-2xl font-bold font-heading text-sky-400">1st</div>
+            <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Robo Soccer & Science</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#contact" class="px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold font-heading text-sm transition shadow-lg shadow-sky-500/20">
+            Contact Me
+          </a>
+          <a href="#achievements" class="px-6 py-3 rounded-lg glass-card text-slate-200 hover:text-white font-medium text-sm transition">
+            Explore Achievements <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile Card / Sidebar -->
+      <div class="md:col-span-4">
+        <div class="glass-card rounded-2xl p-6 relative group">
+          <div class="w-full aspect-square rounded-xl overflow-hidden mb-6 bg-slate-800 border border-slate-700 flex items-center justify-center relative">
+            <!-- Replace src with your cropped photo file when ready -->
+            <img src="https://images.unsplash.com/photo-1517976487588-e9f086b978c4?auto=format&fit=crop&w=800&q=80" alt="Mushfiq Al Rafi" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 text-xs text-slate-300 font-mono">
+              <i class="fa-solid fa-location-dot text-sky-400 mr-1"></i> Dhaka, Bangladesh
+            </div>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Mushfiq Al Rafi</h3>
+          <p class="text-sm text-sky-400 mb-4">Notre Dame College · Batch 2026</p>
+          <div class="space-y-2 text-xs text-slate-400 border-t border-slate-800 pt-4">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-graduation-cap text-sky-400 w-4"></i>
+              <span>Higher Secondary (Science): <strong>GPA 5.00</strong></span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-school text-sky-400 w-4"></i>
+              <span>BIAM Model School (SSC 2024): <strong>GPA 5.00</strong></span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-compass text-sky-400 w-4"></i>
+              <span>Focus: <strong>Aeronautical & Aerospace</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP & EXECUTIVE ROLES -->
+  <section id="leadership" class="py-20 border-t border-slate-800/80 bg-slate-950/40">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-sky-400 font-bold mb-2">Service & Governance</h2>
+        <h3 class="text-3xl font-heading font-bold text-white">Leadership & Club Administration</h3>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Role 1 -->
+        <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-400/20 text-sky-400 flex items-center justify-center mb-4">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <span class="text-xs font-mono text-sky-300 bg-sky-950/60 px-2 py-1 rounded">2026 – 2027</span>
+            <h4 class="text-lg font-bold text-white mt-3">Vice President</h4>
+            <p class="text-sm font-medium text-slate-300">Department of Festival & Outreach</p>
+            <p class="text-xs text-slate-400 mt-1 mb-4">Notre Dame Nature Study Club</p>
+            <p class="text-sm text-slate-400">Spearheading nationwide nature summits, festival logistics, outreach drives, and youth engagement programs.</p>
+          </div>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="w-10 h-10 rounded-lg bg-indigo-500/10 border border-indigo-400/20 text-indigo-400 flex items-center justify-center mb-4">
+              <i class="fa-solid fa-satellite"></i>
+            </div>
+            <span class="text-xs font-mono text-indigo-300 bg-indigo-950/60 px-2 py-1 rounded">2026 – 2027</span>
+            <h4 class="text-lg font-bold text-white mt-3">Vice President</h4>
+            <p class="text-sm font-medium text-slate-300">Department of Administration</p>
+            <p class="text-xs text-slate-400 mt-1 mb-4">Notre Dame Eco and Space Club</p>
+            <p class="text-sm text-slate-400">Managing club administration, space summits, inter-institution partnerships, and scientific exhibitions.</p>
+          </div>
+        </div>
+
+        <!-- Role 3 -->
+        <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-400/20 text-emerald-400 flex items-center justify-center mb-4">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <span class="text-xs font-mono text-emerald-300 bg-emerald-950/60 px-2 py-1 rounded">2026 – 2027</span>
+            <h4 class="text-lg font-bold text-white mt-3">Director</h4>
+            <p class="text-sm font-medium text-slate-300">Media & Academics</p>
+            <p class="text-xs text-slate-400 mt-1 mb-4">Notre Dame Int. Peace & Harmony Club</p>
+            <p class="text-sm text-slate-400">Curating academic themes, conference material, media coverage, and international affairs content.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MUN / Conference Board roles -->
+      <div class="mt-8 glass-card p-6 rounded-2xl">
+        <h4 class="font-heading font-bold text-white text-base mb-4 flex items-center gap-2">
+          <i class="fa-solid fa-landmark-flag text-sky-400"></i> Model United Nations Leadership
+        </h4>
+        <div class="grid sm:grid-cols-3 gap-4 text-sm">
+          <div class="border-l-2 border-sky-400 pl-4 py-1">
+            <span class="text-white font-semibold block">Director, Conference Management</span>
+            <span class="text-slate-400 text-xs">NDCMUN 2026</span>
+          </div>
+          <div class="border-l-2 border-indigo-400 pl-4 py-1">
+            <span class="text-white font-semibold block">Secretariat Board & CMO</span>
+            <span class="text-slate-400 text-xs">NDCMUN 2025</span>
+          </div>
+          <div class="border-l-2 border-emerald-400 pl-4 py-1">
+            <span class="text-white font-semibold block">Conference Management Officer</span>
+            <span class="text-slate-400 text-xs">NDCIMUN 2025</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HONORS & COMPETITIVE ACHIEVEMENTS -->
+  <section id="achievements" class="py-20 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-sky-400 font-bold mb-2">Excellence & Distinction</h2>
+        <h3 class="text-3xl font-heading font-bold text-white">Awards & Academic Achievements</h3>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Card 1 -->
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-400/20 text-amber-400 flex-shrink-0 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h4 class="font-bold text-white text-base">1st Place — Robo Soccer</h4>
+              <span class="text-[10px] font-mono uppercase bg-amber-400/10 text-amber-300 px-2 py-0.5 rounded">Champion</span>
+            </div>
+            <p class="text-xs text-sky-400 mt-0.5">Notre Dame Annual Science Festival 2022 & 32nd GKC</p>
+            <p class="text-sm text-slate-400 mt-2">Designed and piloted a high-torque competitive soccer robot with custom chassis mechanics and remote teleoperation.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-400/20 text-sky-400 flex-shrink-0 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-flask-vial"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h4 class="font-bold text-white text-base">1st Place — Science Project Presentation</h4>
+              <span class="text-[10px] font-mono uppercase bg-sky-400/10 text-sky-300 px-2 py-0.5 rounded">Winner (2023)</span>
+            </div>
+            <p class="text-xs text-sky-400 mt-0.5">BMSC Annual Science Fair (also 3rd Place in 2022)</p>
+            <p class="text-sm text-slate-400 mt-2">Presented scientific project demonstrations evaluating applied physics and engineering solutions.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-400/20 text-purple-400 flex-shrink-0 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-microchip"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white text-base">Research Contributor</h4>
+            <p class="text-xs text-purple-400 mt-0.5">Group C Research Team · Notre Dame Nature Study Club</p>
+            <p class="text-sm text-slate-400 mt-2">Authored and contributed to the investigative study on <em>"Impact of AI on Youth"</em> exploring digital transformation and technology integration.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-rose-500/10 border border-rose-400/20 text-rose-400 flex-shrink-0 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-medal"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white text-base">Order of Service (3rd Class) & MoP Badge</h4>
+            <p class="text-xs text-rose-400 mt-0.5">BMSCELC Award & Messenger of Peace Ring Badge (2023)</p>
+            <p class="text-sm text-slate-400 mt-2">Conferred for distinguished service and contributions; certified in Red Cross & Red Crescent Basic First Aid Training.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENT OPERATIONS & HIGHLIGHTS -->
+  <section id="events" class="py-20 border-t border-slate-800/80 bg-slate-950/40">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-12 gap-12">
+        
+        <div class="md:col-span-6 space-y-6">
+          <h2 class="text-xs uppercase tracking-widest text-sky-400 font-bold">Logistics & Execution</h2>
+          <h3 class="text-3xl font-heading font-bold text-white">Delivered 10+ Major National Summits</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Hands-on experience in organizing, crowd management, protocol, and stage delivery across multidisciplinary conferences:
+          </p>
+
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-center gap-3 glass-card p-3 rounded-lg">
+              <i class="fa-solid fa-check text-sky-400"></i>
+              <span><strong>Bangladesh Earth Summit 2025</strong> — ND Nature Study Club</span>
+            </li>
+            <li class="flex items-center gap-3 glass-card p-3 rounded-lg">
+              <i class="fa-solid fa-check text-sky-400"></i>
+              <span><strong>9th & 8th National Earth & Space Summit</strong> — ND Eco & Space Club</span>
+            </li>
+            <li class="flex items-center gap-3 glass-card p-3 rounded-lg">
+              <i class="fa-solid fa-check text-sky-400"></i>
+              <span><strong>16th & 15th National Nature Summit</strong> — ND Nature Study Club</span>
+            </li>
+            <li class="flex items-center gap-3 glass-card p-3 rounded-lg">
+              <i class="fa-solid fa-check text-sky-400"></i>
+              <span><strong>Fruit Fiesta & Cosmoterrrium 1.0</strong> — Notre Dame Eco & Space Club</span>
+            </li>
+            <li class="flex items-center gap-3 glass-card p-3 rounded-lg">
+              <i class="fa-solid fa-check text-sky-400"></i>
+              <span><strong>THYNK 4.0 & PixelCon 4.0</strong> — ND Information Technology Club</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-6 space-y-6">
+          <h2 class="text-xs uppercase tracking-widest text-sky-400 font-bold">Academic Engagements</h2>
+          <h3 class="text-3xl font-heading font-bold text-white">Competitions & Field Outreach</h3>
+          
+          <div class="space-y-4">
+            <div class="glass-card p-4 rounded-xl">
+              <span class="text-xs font-mono text-sky-400">Robotics & Tech</span>
+              <h5 class="text-white font-semibold mt-1">National Robotics Championship 2025</h5>
+              <p class="text-xs text-slate-400 mt-1">Participant · Also competed at BEC Robo Mania 2022, Traction: Abbhudoy (BRAC University), and IUB Open Day Project Showcase.</p>
+            </div>
+
+            <div class="glass-card p-4 rounded-xl">
+              <span class="text-xs font-mono text-indigo-400">Mathematics & Academics</span>
+              <h5 class="text-white font-semibold mt-1">5th NDC Maths Festival 2025</h5>
+              <p class="text-xs text-slate-400 mt-1">Participant in problem solving and analytical mathematical evaluation.</p>
+            </div>
+
+            <div class="glass-card p-4 rounded-xl">
+              <span class="text-xs font-mono text-emerald-400">Environmental Awareness</span>
+              <h5 class="text-white font-semibold mt-1">Forest Ministry Tree Identification & World Fishing Cat Day</h5>
+              <p class="text-xs text-slate-400 mt-1">Represented student bodies at national biological conservation seminars and NSU Eco Club sessions.</p>
+            </div>
+
+            <div class="glass-card p-4 rounded-xl">
+              <span class="text-xs font-mono text-amber-400">Strategic Chess</span>
+              <h5 class="text-white font-semibold mt-1">Runner-up, BMSCELC Intra-School Chess</h5>
+              <p class="text-xs text-slate-400 mt-1">Competitive chess finalist showcasing tactical foresight and focus.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS & LANGUAGES -->
+  <section class="py-16 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="glass-card p-6 rounded-2xl">
+          <h4 class="font-heading font-bold text-white mb-3 flex items-center gap-2">
+            <i class="fa-solid fa-brain text-sky-400"></i> Core Interests
+          </h4>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300">Aeronautics</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300">Aerospace Systems</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300">Robotics</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300">Environmental Conservation</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300">Chess Strategy</span>
+          </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+          <h4 class="font-heading font-bold text-white mb-3 flex items-center gap-2">
+            <i class="fa-solid fa-code text-indigo-400"></i> Digital & Software
+          </h4>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300">Microsoft Word</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300">Google Sheets</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300">Educode Training</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300">Conference Operations</span>
+          </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+          <h4 class="font-heading font-bold text-white mb-3 flex items-center gap-2">
+            <i class="fa-solid fa-language text-emerald-400"></i> Languages
+          </h4>
+          <div class="space-y-1.5 text-xs text-slate-300">
+            <div class="flex justify-between"><span>Bengali</span><span class="text-sky-400">Native</span></div>
+            <div class="flex justify-between"><span>English</span><span class="text-sky-400">Intermediate / Professional</span></div>
+            <div class="flex justify-between"><span>Hindi</span><span class="text-sky-400">Beginner</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="py-20 border-t border-slate-800/80 bg-slate-950">
+    <div class="max-w-4xl mx-auto px-6 text-center space-y-6">
+      <h2 class="text-xs uppercase tracking-widest text-sky-400 font-bold">Connect</h2>
+      <h3 class="text-3xl md:text-4xl font-heading font-bold text-white">Let’s Build Something Meaningful</h3>
+      <p class="text-slate-400 max-w-xl mx-auto text-sm">
+        I am actively preparing for undergraduate admissions abroad in Aeronautical Engineering and welcome collaborations on robotics, youth events, and scientific research.
+      </p>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+        <a href="mailto:rafi.deepstormml@gmail.com" class="px-6 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold font-heading text-sm transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-envelope"></i> rafi.deepstormml@gmail.com
+        </a>
+        <a href="tel:+88801534606605" class="px-6 py-3 rounded-xl glass-card text-white hover:text-sky-400 text-sm font-medium transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-phone"></i> +888 01534-606605
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 border-t border-slate-900 text-center text-xs text-slate-500">
+    <p>© 2025 Mushfiq Al Rafi · Built with Tailwind CSS</p>
+  </footer>
+
+</body>
+</html>
